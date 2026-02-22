@@ -1,15 +1,20 @@
 {
-  "name": "robloxmcp",
-  "version": "1.0.0",
+  "name": "roblox-mcp",
+  "version": "2.0.0",
+  "description": "MCP server for Roblox Studio — 12 tools for AI-driven game development",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "check": "node -c index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": ["roblox", "mcp", "studio", "ai", "model-context-protocol"],
+  "author": "RedRift",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.26.0"
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.76"
   }
 }
